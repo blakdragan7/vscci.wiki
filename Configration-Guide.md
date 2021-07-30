@@ -27,5 +27,14 @@ To White list a player just add them to this file like this
   ]
 }
 ```
+An example of adding multiple users would be this
+```
+{
+  "Whitelist": [
+    "blakdragan7",
+    "SomeOtherUser123"
+  ]
+}
+```
 After that you must restart the server for the changes to be picked up.
  

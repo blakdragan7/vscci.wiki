@@ -45,7 +45,7 @@ Basic nodes perform very simply tasks like adding and subtracting. The only outl
 Flow nodes directly effect the execution flow. Some examples would be the "For Loop" node which performs the same task multiple times depending on the inputs supplied
 
 ### Action Nodes
-Action nodes are the only nodes which actually do something with the inputs given rather then just modify them The only actions nodes currently available are the "Show Chat Local" node and the "Run Server Command" node.
+Action nodes are the only nodes which actually do something with the inputs given rather then just modify them The only actions nodes currently available are the "Show Chat Local" node and the "Run Server Command" node. Certain action nodes are run server side. If this is the case then they can only do something if the player has permission to have events server side. If the player does not have permission to do this a big red "x" will be on top of the server nodes. All nodes that execute server side will have the word "server" in there title somewhere. More details on how to add permissions for players is [here](https://github.com/blakdragan7/vscci/wiki/Configration-Guide)
 
 ### Comparison Nodes
 Comparison nodes are pretty self explanatory. They allow comparisons between same types. i.e. check if one value is less then another etc..

@@ -10,4 +10,22 @@ To connect to streamlabs just paste the "Socket API" token into the "Streamlabs 
 2. Your Socket API Token
 
 To the right of "Your Socket API Token" there is a button "copy" just press that button and you will have the correct token to paste into the "Streamlabs key" text box.
+
+## Whitelisting Players
+By default, all players can do anything they want client side but can not do anything server side. To allow a player to perform any server side action, just add them to the white list located at {YourVintageStroyInstallDir}/VintageStoryData/ModConfig/vscci.json. The file will autogenerate on the first launch and will look like this
+```
+{
+  "Whitelist": [
+  ]
+}
+```
+To White list a player just add them to this file like this
+```
+{
+  "Whitelist": [
+    "blakdragan7"
+  ]
+}
+```
+After that you must restart the server for the changes to be picked up.
  

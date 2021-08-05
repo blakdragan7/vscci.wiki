@@ -13,7 +13,7 @@ Inputs represent what the node needs to do whatever it does. Each input has a ty
 * Red = Boolean (represents true or false)
 * Purple = string (some kind of text, like words or a sentence)
 * White = executable (This is the execution pin. Without this being connected this node never does anything)
-* Blue = Entity
+* Blue = Entity (Any moving animated non block object)
 * Yellow = Vector (X,Y,Z values usually meant for position or direction)
 ### Outputs
 Outputs represent the result of the node doing whatever it does. Outputs have the same color scheme inputs do. And if you are trying to connect an input (or vice versa) you must connect to the same color. 

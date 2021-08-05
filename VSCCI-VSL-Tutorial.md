@@ -9,12 +9,12 @@ The most basic of the basics is a node. Each node contains up to three parts
 * Title  
 ### Inputs
 Inputs represent what the node needs to do whatever it does. Each input has a type associated with it. The types are shown via the color of the nodes.
-* Bright Green = int (number without decimal)
-* Darker Green = float (Number with decimals)
-* Blue Green = Double (Same as float but allows for more decimal places)
+* Bright Green = Number
 * Red = Boolean (represents true or false)
 * Purple = string (some kind of text, like words or a sentence)
 * White = executable (This is the execution pin. Without this being connected this node never does anything)
+* Blue = Entity
+* Yellow = Vector (X,Y,Z values usually meant for position or direction)
 ### Outputs
 Outputs represent the result of the node doing whatever it does. Outputs have the same color scheme inputs do. And if you are trying to connect an input (or vice versa) you must connect to the same color. 
 ### Title
